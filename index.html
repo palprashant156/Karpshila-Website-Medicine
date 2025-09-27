@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Karshipla Healthcare LLP - Trusted Global Exporter of Quality Medicines
+    </title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Allura&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <nav class="nav">
+        <div class="nav-container">
+          <div class="logo">
+            <img
+              src="assets-images/karpshilalogo.png"
+              alt="Karshipla Healthcare LLP logo"
+            />
+          </div>
+          <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li class="dropdown">
+              <a href="products.html"
+                >Products <i class="fas fa-chevron-down"></i
+              ></a>
+            </li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+          <button class="cta-button">Get in Touch</button>
+          <button class="mobile-menu-toggle" onclick="toggleMobileMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+        <div class="mobile-menu" id="mobileMenu">
+          <ul class="mobile-nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="products.html" class="active">Products</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+          <div class="mobile-separator"></div>
+          <button class="mobile-cta-button">Get in Touch</button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-overlay">
+        <div class="hero-layout container">
+          <div class="hero-left">
+            <div class="hero-content">
+              <h1>Trusted Global Exporter of Quality Medicines</h1>
+              <p>Your Trusted Partner in Global Pharmaceutical Supply</p>
+              <div class="hero-buttons">
+                <a href="categories.html" class="btn-hero-primary">Explore Products</a>
+                <a href="#contact" class="btn-hero-outline">Contact Us</a>
+              </div>
+            </div>
+          </div>
+          <div class="hero-right">
+            <img
+              src="assets-images/medicine.png"
+              alt="Medicine graphic"
+              class="medicine-image"
+            />
+            <div class="floating-pills">
+              <div class="pill pill-1"></div>
+              <div class="pill pill-2"></div>
+              <div class="pill pill-3"></div>
+              <div class="pill pill-4"></div>
+              <div class="pill pill-5"></div>
+              <div class="particle particle-1"></div>
+              <div class="particle particle-2"></div>
+              <div class="particle particle-3"></div>
+              <div class="particle particle-4"></div>
+              <div class="particle particle-5"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Global Impact Section -->
+    <section class="global-impact">
+      <div class="container">
+        <h2>Our Global Impact</h2>
+        <p>
+          Delivering pharmaceutical excellence across continents with unwavering
+          commitment to quality and innovation.
+        </p>
+        <div class="stats-grid">
+          <div class="stat-card">
+            <i class="fas fa-globe"></i>
+            <h3>30+</h3>
+            <p>Co-manufacturer</p>
+          </div>
+          <div class="stat-card">
+            <i class="fas fa-industry"></i>
+            <h3>500</h3>
+            <p>Formulations</p>
+          </div>
+          <div class="stat-card">
+            <i class="fas fa-building"></i>
+            <h3>12</h3>
+            <p>WHO-GMP Units</p>
+          </div>
+          <div class="stat-card">
+            <i class="fas fa-truck"></i>
+            <h3>98%</h3>
+            <p>Cold Chain Success</p>
+          </div>
+          <div class="stat-card">
+            <i class="fas fa-file-alt"></i>
+            <h3>250</h3>
+            <p>Regulatory Dossiers</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+      <div class="container">
+        <div class="about-content">
+          <div class="about-text">
+            <h2>About Karshipla Healthcare</h2>
+            <p>
+              Karshipla is a government-recognized export house with over 40
+              years of experience in the pharmaceutical industry. We offer more
+              than 500. formulations across various therapeutic segments
+              including Oncology, Cardiac, Orthopedic, Diabetic, and many more.
+            </p>
+            <ul class="features-list">
+              <li>
+                <i class="fas fa-check"></i> Government recognized Star Export
+                House
+              </li>
+              <li>
+                <i class="fas fa-check"></i> WHO-GMP certified manufacturing
+                facilities
+              </li>
+              <li>
+                <i class="fas fa-check"></i> Comprehensive regulatory and
+                documentation support
+              </li>
+              <li>
+                <i class="fas fa-check"></i> End-to-end supply chain management
+              </li>
+            </ul>
+            <button class="btn-primary">Read More</button>
+          </div>
+          <div class="about-image">
+            <img
+              src="assets-images/laboratory.jpg"
+              alt="Pharmaceutical laboratory"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Journey Section -->
+    <section class="journey">
+      <div class="container">
+        <h2>Our Journey</h2>
+        <div class="timeline-horizontal">
+          <div class="track-line"></div>
+
+          <div class="milestone">
+            <div class="year-badge">2015</div>
+            <div class="milestone-card">
+              <h3>Founding</h3>
+              <p>Industry veteran launches pharmaceutical venture</p>
+            </div>
+          </div>
+
+          <div class="milestone">
+            <div class="year-badge">2015</div>
+            <div class="milestone-card">
+              <h3>Mission</h3>
+              <p>Collaborate with top‑certified manufacturers</p>
+            </div>
+          </div>
+
+          <div class="milestone">
+            <div class="year-badge">2015–2018</div>
+            <div class="milestone-card">
+              <h3>Expansion</h3>
+              <p>Built base in Karnataka and Maharashtra</p>
+            </div>
+          </div>
+
+          <div class="milestone">
+            <div class="year-badge">2015–2018</div>
+            <div class="milestone-card">
+              <h3>Partnerships</h3>
+              <p>Secured key supply and institutional deals</p>
+            </div>
+          </div>
+
+          <div class="milestone">
+            <div class="year-badge">2019+</div>
+            <div class="milestone-card">
+              <h3>Global Presence</h3>
+              <p>Expanded exports to new regions worldwide</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Global Markets Section -->
+    <section class="global-markets">
+      <div class="container">
+        <h2>Our Global Markets</h2>
+        <div class="map-container">
+          <img src="assets-images/map.png" alt="Global map" />
+        </div>
+        <div class="markets-grid">
+          <div class="market-column">
+            <div class="market-header">
+              <img
+                src="logos/Vector (1).png"
+                alt="Location pin"
+                class="location-icon"
+              />
+              <h3>Africa</h3>
+            </div>
+            <div class="country-tags">
+              <span class="tag">Nigeria</span> <span class="tag">Kenya</span>
+              <span class="tag">Ghana</span> <span class="tag">Tanzania</span>
+              <span class="tag">Uganda</span> <span class="tag">Ethiopia</span>
+              <span class="tag">South Africa</span>
+              <span class="tag">+5 more</span>
+            </div>
+          </div>
+          <div class="market-column">
+            <div class="market-header">
+              <img
+                src="logos/Vector (1).png"
+                alt="Location pin"
+                class="location-icon"
+              />
+              <h3>Asia</h3>
+            </div>
+            <div class="country-tags">
+              <span class="tag">Philippines</span>
+              <span class="tag">Vietnam</span> <span class="tag">Myanmar</span>
+              <span class="tag">Cambodia</span>
+              <span class="tag">Sri Lanka</span> <span class="tag">Nepal</span>
+              <span class="tag">Bangladesh</span>
+              <span class="tag">+4 more</span>
+            </div>
+          </div>
+          <div class="market-column">
+            <div class="market-header">
+              <img
+                src="logos/Vector (1).png"
+                alt="Location pin"
+                class="location-icon"
+              />
+              <h3>Middle East</h3>
+            </div>
+            <div class="country-tags">
+              <span class="tag">UAE</span>
+              <span class="tag">Saudi Arabia</span>
+              <span class="tag">Oman</span> <span class="tag">Qatar</span>
+              <span class="tag">Jordan</span> <span class="tag">Iraq</span>
+              <span class="tag">+3 more</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Business Model Section -->
+    <section class="business-model">
+      <div class="container">
+        <h2>Our Business Model</h2>
+        <div class="business-cards">
+          <div class="business-card">
+            <i class="fas fa-industry"></i>
+            <h3>Contract Manufacturing</h3>
+            <p>
+              Custom pharmaceutical manufacturing solutions tailored to your
+              specific requirements with full regulatory compliance.
+            </p>
+          </div>
+          <div class="business-card">
+            <i class="fas fa-store"></i>
+            <h3>Domestic Distribution</h3>
+            <p>
+              Comprehensive distribution network across domestic markets
+              ensuring timely delivery and quality assurance.
+            </p>
+          </div>
+          <div class="business-card">
+            <i class="fas fa-globe"></i>
+            <h3>International Exports</h3>
+            <p>
+              Global export services with complete documentation, regulatory
+              support, and logistics management.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Manufacturing Excellence Section -->
+    <section class="manufacturing-excellence">
+      <div class="manufacturing-overlay">
+        <div class="container">
+          <h2>Manufacturing Excellence</h2>
+          <p>
+            State-of-the-art facilities ensuring the highest quality standards.
+          </p>
+          <div class="excellence-stats">
+            <div class="excellence-card">
+              <h3>12</h3>
+              <p>Manufacturing Units</p>
+            </div>
+            <div class="excellence-card">
+              <h3>100</h3>
+              <p>Quality Checks per Batch</p>
+            </div>
+            <div class="excellence-card">
+              <h3>99.9%</h3>
+              <p>Quality Success Rate (%)</p>
+            </div>
+            <div class="excellence-card">
+              <h3>5</h3>
+              <p>International Certifications</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services">
+      <div class="container">
+        <h2>Services for Importers</h2>
+        <div class="services-grid">
+          <div class="service-card">
+            <i class="fas fa-industry"></i>
+            <h3>Contract Manufacturing</h3>
+            <p>
+              Custom pharmaceutical manufacturing with full regulatory
+              compliance and quality assurance.
+            </p>
+          </div>
+          <div class="service-card">
+            <i class="fas fa-file-alt"></i>
+            <h3>Regulatory Support</h3>
+            <p>
+              Comprehensive regulatory documentation and compliance support for
+              international markets.
+            </p>
+          </div>
+          <div class="service-card">
+            <i class="fas fa-flask"></i>
+            <h3>Clinical Supply</h3>
+            <p>
+              Specialized clinical trial supplies with proper documentation and
+              quality control.
+            </p>
+          </div>
+          <div class="service-card">
+            <i class="fas fa-handshake"></i>
+            <h3>Tender Support</h3>
+            <p>
+              Complete tender documentation and bidding support for government
+              and institutional contracts.
+            </p>
+          </div>
+          <div class="service-card">
+            <i class="fas fa-thermometer-half"></i>
+            <h3>Cold Chain Logistics</h3>
+            <p>
+              Temperature-controlled logistics ensuring product integrity
+              throughout the supply chain.
+            </p>
+          </div>
+          <div class="service-card">
+            <i class="fas fa-globe"></i>
+            <h3>Global Sourcing</h3>
+            <p>
+              Worldwide sourcing capabilities with quality assurance and
+              regulatory compliance.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Partner CTA Section -->
+    <section class="partner-cta">
+      <div class="container">
+        <h2>
+          Partner with Karshipla Healthcare for Trusted Pharmaceutical Exports
+        </h2>
+        <p>
+          Join our global network of partners and benefit from our expertise in
+          pharmaceutical manufacturing, regulatory support, and global
+          distribution.
+        </p>
+        <div class="cta-buttons">
+          <a href="#contact" class="btn-white">Get in Touch</a>
+          <a href="categories.html" class="btn-ghost-white">View Products</a>
+        </div>
+        <div class="feature-badges">
+          <div class="badge">
+            <i class="fas fa-check"></i>
+            <span>WHO-GMP Certified</span>
+          </div>
+          <div class="badge">
+            <i class="fas fa-star"></i>
+            <span>Govt Recognized Star Export House</span>
+          </div>
+          <div class="badge">
+            <i class="fas fa-globe"></i>
+            <span>30+ Countries Served</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+      <div class="container">
+        <h1 class="contact-title">Get in Touch</h1>
+        <div class="contact-grid">
+          <div class="contact-form">
+            <form>
+              <div class="form-group">
+                <label for="fullName">Full Name</label>
+                <input
+                  type="text"
+                  id="fullName"
+                  name="fullName"
+                  placeholder="Your name"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="Your email"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="company">Company</label>
+                <input
+                  type="text"
+                  id="company"
+                  name="company"
+                  placeholder="Your company"
+                />
+              </div>
+              <div class="form-group">
+                <label for="inquiryType">Inquiry Type</label>
+                <select id="inquiryType" name="inquiryType" required>
+                  <option value="">Select an option</option>
+                  <option value="general">General Inquiry</option>
+                  <option value="partnership">Partnership</option>
+                  <option value="products">Products</option>
+                  <option value="support">Support</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  placeholder="Your message"
+                  rows="5"
+                  required
+                ></textarea>
+              </div>
+              <button type="submit" class="btn-submit">Send Message</button>
+            </form>
+          </div>
+          <div class="contact-right">
+            <div class="contact-card">
+              <h3>Contact Information</h3>
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <div class="contact-details">
+                  <strong>Headquarters</strong>
+                  <p>
+                    Karshipla Tower, 42 Pharmaceutical Avenue<br />Mumbai
+                    400001, Maharashtra, India
+                  </p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="fas fa-phone"></i>
+                </div>
+                <div class="contact-details">
+                  <strong>Phone</strong>
+                  <p>+91 22 4567 8900<br />+91 22 4567 8901</p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="fas fa-envelope"></i>
+                </div>
+                <div class="contact-details">
+                  <strong>Email</strong>
+                  <p>info@karshipla.com<br />partnerships@karshipla.com</p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="fas fa-clock"></i>
+                </div>
+                <div class="contact-details">
+                  <strong>Business Hours</strong>
+                  <p>
+                    Monday - Friday: 9:00 AM - 6:00 PM<br />Saturday: 9:00 AM -
+                    1:00 PM
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="connect-card">
+              <h3>Connect With Us</h3>
+              <div class="connect-icons">
+                <a href="#" class="circle" aria-label="Facebook">
+                  <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="#" class="circle" aria-label="LinkedIn">
+                  <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a href="#" class="circle" aria-label="Twitter">
+                  <i class="fab fa-twitter"></i>
+                </a>
+                <a href="#" class="circle" aria-label="Instagram">
+                  <i class="fab fa-instagram"></i>
+                </a>
+                <a href="#" class="circle" aria-label="YouTube">
+                  <i class="fab fa-youtube"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-col about">
+            <div class="footer-logo brand">
+              <span>Karshipla</span>
+            </div>
+            <p>
+              Your trusted partner in global pharmaceutical supply with over 40
+              years of experience in manufacturing and exporting quality
+              medicines.
+            </p>
+            <div class="social-icons">
+              <a aria-label="LinkedIn" href="#"
+                ><i class="fab fa-linkedin-in"></i
+              ></a>
+              <a aria-label="X" href="#"><i class="fab fa-x-twitter"></i></a>
+              <a aria-label="Facebook" href="#"
+                ><i class="fab fa-facebook-f"></i
+              ></a>
+              <a aria-label="Instagram" href="#"
+                ><i class="fab fa-instagram"></i
+              ></a>
+            </div>
+          </div>
+          <div class="footer-col links">
+            <h3>Quick Links</h3>
+            <ul>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="#products">Products</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#markets">Global Presence</a></li>
+              <li><a href="#manufacturing">Manufacturing</a></li>
+              <li><a href="#contact">Contact Us</a></li>
+            </ul>
+          </div>
+          <div class="footer-col contact">
+            <h3>Contact Information</h3>
+            <div class="contact-info">
+              <div class="contact-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <span
+                  >123 Pharmaceutical Avenue, Chennai - 600001, Tamil Nadu,
+                  India</span
+                >
+              </div>
+              <div class="contact-item">
+                <i class="fas fa-phone"></i>
+                <span>+91 44 2345 6789</span>
+              </div>
+              <div class="contact-item">
+                <i class="fas fa-envelope"></i>
+                <span>exports@karshipla.com</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="footer-divider"></div>
+        <div class="footer-bottom">
+          <p class="copy">
+            &copy; 2025 Karshipla Healthcare LLP. All rights reserved.
+          </p>
+          <div class="legal-links">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Cookie Policy</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      function toggleMobileMenu() {
+        const mobileMenu = document.getElementById("mobileMenu");
+        mobileMenu.classList.toggle("active");
+      }
+    </script>
+  </body>
+</html>

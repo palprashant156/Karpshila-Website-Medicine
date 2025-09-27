@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Healthcare Categories - Karshipla Healthcare LLP</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Allura&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <div class="logo">
+                    <img src="assets-images/karpshilalogo.png" alt="Karshipla Healthcare LLP logo">
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li class="dropdown">
+                        <a href="products.html">Products <i class="fas fa-chevron-down"></i></a>
+                    </li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+                <button class="cta-button">Get in Touch</button>
+                <button class="mobile-menu-toggle" onclick="toggleMobileMenu()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+            <div class="mobile-menu" id="mobileMenu">
+                <ul class="mobile-nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+                <div class="mobile-separator"></div>
+                <button class="mobile-cta-button">Get in Touch</button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Categories Hero -->
+    <section class="categories-hero">
+        <div class="container">
+            <h1>Explore Our Healthcare Categories</h1>
+            <p class="sub">Karshipla Healthcare LLP offers high‑quality, globally trusted products across Pharmaceuticals, Nutraceuticals, and Herbal wellness. Choose a category to begin.</p>
+        </div>
+    </section>
+
+    <!-- Category Cards -->
+    <section class="category-section">
+        <div class="container">
+            <div class="category-cards">
+                <div class="category-card v2 pharma">
+                    <div class="icon"><i class="fas fa-capsules"></i></div>
+                    <h3>Pharma</h3>
+                    <p>Our pharmaceutical range includes high‑quality allopathic medicines for various therapeutic needs. We offer treatments for chronic conditions, acute illnesses, and preventive healthcare solutions.</p>
+                    <a href="products.html" class="btn-cat blue">Explore Pharma</a>
+                </div>
+                <div class="category-card v2 herbal">
+                    <div class="icon"><i class="fas fa-leaf"></i></div>
+                    <h3>Herbal</h3>
+                    <p>Our herbal collection features Ayurvedic and plant‑based wellness products derived from ancient wisdom and modern research. Natural solutions for holistic health and wellbeing.</p>
+                    <a href="#" class="btn-cat green">Explore Herbal</a>
+                </div>
+                <div class="category-card v2 nutra">
+                    <div class="icon"><i class="fas fa-apple-alt"></i></div>
+                    <h3>Nutra</h3>
+                    <p>Our nutraceutical supplements are formulated to enhance health and nutrition. From vitamins and minerals to protein supplements and specialized formulations for specific health goals.</p>
+                    <a href="#" class="btn-cat orange">Explore Nutra</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Highlights Row -->
+    <section class="highlights">
+        <div class="container">
+            <div class="highlights-grid">
+                <div class="highlight-item">
+                    <div class="h-icon blue"><i class="fas fa-globe"></i></div>
+                    <div class="h-text">
+                        <h4>Global Reach</h4>
+                        <p>Serving 20+ countries across Asia, Europe, Africa, and the Middle East with consistent quality and reliability.</p>
+                    </div>
+                </div>
+                <div class="highlight-item">
+                    <div class="h-icon green"><i class="fas fa-certificate"></i></div>
+                    <div class="h-text">
+                        <h4>WHO‑GMP Certified Units</h4>
+                        <p>All our manufacturing facilities adhere to the highest international standards of quality and safety.</p>
+                    </div>
+                </div>
+                <div class="highlight-item">
+                    <div class="h-icon orange"><i class="fas fa-flask"></i></div>
+                    <div class="h-text">
+                        <h4>Science‑Backed Formulations</h4>
+                        <p>Our products are developed through rigorous research and clinical validation for maximum efficacy.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonial -->
+    <section class="category-testimonial">
+        <div class="container">
+            <blockquote>
+                Karshipla's product quality and consistency have made them our preferred partner for healthcare products. Their commitment to excellence is evident in every batch.
+            </blockquote>
+            <p class="author">Dr. Ahmed Al‑Farsi — <span>Medical Supplies Distributor, UAE</span></p>
+        </div>
+    </section>
+
+    <!-- Partner CTA -->
+    <section class="partner-with-us">
+        <div class="container">
+            <h2>Partner With Us</h2>
+            <p>Join our global network of healthcare partners and distributors. Discover how Karshipla Healthcare can support your business with quality products and reliable service.</p>
+            <a href="index.html#contact" class="btn-primary">Contact Us</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-col about">
+                    <div class="footer-logo brand">
+                        <span>Karshipla</span>
+                    </div>
+                    <p>Your trusted partner in global pharmaceutical supply with over 40 years of experience in manufacturing and exporting quality medicines.</p>
+                    <div class="social-icons">
+                        <a aria-label="LinkedIn" href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a aria-label="X" href="#"><i class="fab fa-x-twitter"></i></a>
+                        <a aria-label="Facebook" href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a aria-label="Instagram" href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#markets">Global Presence</a></li>
+                        <li><a href="#manufacturing">Manufacturing</a></li>
+                        <li><a href="index.html#contact">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col contact">
+                    <h3>Contact Information</h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>123 Pharmaceutical Avenue, Chennai - 600001, Tamil Nadu, India</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+91 44 2345 6789</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>exports@karshipla.com</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-divider"></div>
+            <div class="footer-bottom">
+                <p class="copy">&copy; 2025 Karshipla Healthcare LLP. All rights reserved.</p>
+                <div class="legal-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <script>
+    function toggleMobileMenu() {
+        const mobileMenu = document.getElementById('mobileMenu');
+        mobileMenu.classList.toggle('active');
+    }
+    </script>
+</body>
+</html>
